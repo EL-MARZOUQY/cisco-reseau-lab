@@ -81,4 +81,4 @@ L'infrastructure est conçue pour garantir la tolérance aux pannes, l'évolutiv
 ---
 
 ## 📝 Auteur
-Réalisé par **Amine El-Marzouqi** dans le cadre de travaux pratiques en Systèmes et Réseaux.
+Réalisé par **Amine El-Marzouqy** dans le cadre de travaux pratiques en Systèmes et Réseaux.
